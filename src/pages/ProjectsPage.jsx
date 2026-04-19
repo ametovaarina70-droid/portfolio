@@ -9,24 +9,24 @@ import sampleImage from "../assets/calcu.png";
 const ProjectsPage = () => {
   const projects = [
     {
-      title: "나의 프로젝트1",
-      description: "React를 사용하여 만든 계산기 애플리케이션",
+      title: "My project 1",
+      description: "A simple calculator app built with React",
       image: sampleImage,
     },
     {
-      title: "나의 프로젝트2",
-      description: "캡스톤 프로젝트에서의 딥러닝 기반 영상 분류 시스템",
+      title: "My project 2",
+      description: "Deep Learning-based image classification system in a capstone project",
     },
     {
-      title: "나의 프로젝트3",
-      description: "나만의 맛집 저장리스트 ~~",
+      title: "My project 3",
+      description: "My own restaurant bookmark list",
       link: "https://map.naver.com/p/entry/place/18697937?c=15.00,0,0,0,dh",
     },
   ];
 
   return (
     <div className="projects-container">
-      <h2>프로젝트</h2>
+      <h2>Projects</h2>
       <div className="project-grid">
         {projects.map((project, index) => (
           <ProjectCard

@@ -7,7 +7,7 @@ const AboutPage = () => {
 
   return (
     <div className="about-container">
-      <h2>자기소개</h2>
+      <h2>About Me</h2>
       <ProfileCard />
       <SkillsList skills={skills} />
     </div>

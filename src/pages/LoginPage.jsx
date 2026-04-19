@@ -16,10 +16,10 @@ const LoginPage = ({ onLogin }) => {
 
   return (
     <div className="login-container">
-      <h2>로그인</h2>
+      <h2>Login</h2>
       <form onSubmit={handleSubmit}>
         <div>
-          <label>아이디:</label>
+          <label>Username:</label>
           <input
             type="text"
             value={username}
@@ -27,7 +27,7 @@ const LoginPage = ({ onLogin }) => {
           />
         </div>
         <div>
-          <label>비밀번호:</label>
+          <label>Password:</label>
           <input
             type="password"
             value={password}
@@ -35,7 +35,7 @@ const LoginPage = ({ onLogin }) => {
           />
         </div>
         {error && <p className="error">{error}</p>}
-        <button type="submit">로그인</button>
+        <button type="submit">Login</button>
       </form>
     </div>
   );

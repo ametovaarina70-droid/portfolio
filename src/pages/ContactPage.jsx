@@ -5,7 +5,7 @@ import ContactForm from "../components/ContactForm";
 const ContactPage = () => {
   return (
     <div className="contact-container">
-      <h2>연락처</h2>
+      <h2>Contact</h2>
       <ContactInfo />
       <ContactForm />
     </div>
